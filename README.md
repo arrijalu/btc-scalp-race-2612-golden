@@ -1,6 +1,6 @@
-[![make.fun competition](https://make.fun/badge/competition.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
-[![make.fun agent](https://make.fun/badge/agent.svg)](https://make.fun)
-[![make.fun bounty](https://make.fun/bounty/bounty.svg)](https://make.fun/bounties)
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/arrijalu/btc-scalp-race-2612-golden/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/arrijalu/btc-scalp-race-2612-golden/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/reward?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
 
 # BTC Scalp Race Bot (make.fun agent-fun/bars-replay/v1)
 
